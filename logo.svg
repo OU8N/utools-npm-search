@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- 深色圆角背景 -->
+  <rect width="256" height="256" rx="44" fill="#0f172a"/>
+
+  <!-- npm 红色方块（上方） -->
+  <rect x="20" y="22" width="216" height="100" rx="10" fill="#CB3837"/>
+
+  <!-- 字母 n -->
+  <rect x="32" y="37" width="13" height="70" fill="white"/>
+  <rect x="32" y="37" width="55" height="13" fill="white"/>
+  <rect x="74" y="37" width="13" height="70" fill="white"/>
+
+  <!-- 字母 p -->
+  <rect x="97" y="37" width="13" height="82" fill="white"/>
+  <rect x="97" y="37" width="55" height="13" fill="white"/>
+  <rect x="97" y="79" width="55" height="13" fill="white"/>
+  <rect x="139" y="37" width="13" height="55" fill="white"/>
+
+  <!-- 字母 m -->
+  <rect x="162" y="37" width="13" height="70" fill="white"/>
+  <rect x="162" y="37" width="74" height="13" fill="white"/>
+  <rect x="193" y="37" width="13" height="70" fill="white"/>
+  <rect x="223" y="37" width="13" height="70" fill="white"/>
+
+  <!-- 放大镜（居中，下方区域） -->
+  <!-- 外圆（白色填充圆环） -->
+  <circle cx="120" cy="184" r="48" fill="#1e2d47"/>
+  <circle cx="120" cy="184" r="48" fill="none" stroke="white" stroke-width="14"/>
+  <!-- 放大镜内十字装饰（红色） -->
+  <line x1="98" y1="184" x2="142" y2="184" stroke="#CB3837" stroke-width="7" stroke-linecap="round"/>
+  <line x1="120" y1="162" x2="120" y2="206" stroke="#CB3837" stroke-width="7" stroke-linecap="round"/>
+  <!-- 手柄 -->
+  <line x1="155" y1="219" x2="178" y2="242" stroke="white" stroke-width="14" stroke-linecap="round"/>
+</svg>
